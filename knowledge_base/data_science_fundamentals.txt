@@ -1,0 +1,206 @@
+Data Science Fundamentals
+
+Data science is an interdisciplinary field that uses scientific methods, processes, algorithms, and systems to extract knowledge and insights from structured and unstructured data.
+
+Core Components:
+
+1. Statistics and Probability
+Foundation of data analysis and inference.
+
+Descriptive Statistics:
+- Mean, median, mode: Measures of central tendency
+- Standard deviation, variance: Measures of spread
+- Percentiles, quartiles: Distribution understanding
+
+Inferential Statistics:
+- Hypothesis testing: Testing assumptions about data
+- Confidence intervals: Range of plausible values
+- P-values: Statistical significance
+- A/B testing: Comparing two versions
+
+Probability Distributions:
+- Normal (Gaussian) distribution: Bell curve, most common
+- Binomial: Success/failure outcomes
+- Poisson: Event counts over time
+
+2. Data Collection and Sources
+
+Primary Data: Collected directly for your purpose
+- Surveys, experiments, observations
+
+Secondary Data: Already collected by others
+- Public datasets, APIs, web scraping
+
+Data Types:
+- Structured: Tables, databases (CSV, SQL)
+- Semi-structured: JSON, XML
+- Unstructured: Text, images, videos
+
+3. Data Cleaning and Preprocessing
+
+Missing Data:
+- Deletion: Remove rows/columns with missing values
+- Imputation: Fill with mean, median, or predicted values
+- Forward/Backward fill: Use adjacent values
+
+Outlier Detection:
+- Statistical methods: IQR, Z-score
+- Visualization: Box plots, scatter plots
+- Domain knowledge: Understand if outliers are errors or valid
+
+Data Transformation:
+- Normalization: Scale to 0-1 range
+- Standardization: Mean=0, SD=1
+- Log transformation: Handle skewed data
+- Encoding categorical variables: One-hot encoding, label encoding
+
+4. Exploratory Data Analysis (EDA)
+
+Purpose: Understand data before modeling
+
+Key Steps:
+1. Summary statistics: Get overview of numerical features
+2. Distributions: Histograms, density plots
+3. Relationships: Correlation matrices, scatter plots
+4. Patterns: Time series plots, groupby analysis
+5. Anomalies: Identify unusual patterns
+
+Common Visualizations:
+- Histograms: Distribution of single variable
+- Scatter plots: Relationship between two variables
+- Box plots: Distribution and outliers
+- Heatmaps: Correlation between features
+- Bar charts: Categorical comparisons
+- Line plots: Time series trends
+
+5. Feature Engineering
+
+Creating new features from existing data to improve model performance.
+
+Techniques:
+- Binning: Convert continuous to categorical
+- Interaction features: Multiply/combine features
+- Polynomial features: x², x³ for non-linear relationships
+- Date features: Extract year, month, day, day of week
+- Text features: Word counts, TF-IDF, embeddings
+- Domain-specific: Use subject matter expertise
+
+Feature Selection:
+- Correlation analysis: Remove highly correlated features
+- Feature importance: From tree-based models
+- Recursive feature elimination
+- Domain knowledge: Keep meaningful features
+
+6. Model Evaluation Metrics
+
+Classification:
+- Accuracy: Overall correctness (can be misleading with imbalanced data)
+- Precision: Of predicted positives, how many are correct
+- Recall (Sensitivity): Of actual positives, how many detected
+- F1-Score: Harmonic mean of precision and recall
+- ROC-AUC: Performance across different thresholds
+- Confusion Matrix: Detailed breakdown of predictions
+
+Regression:
+- Mean Absolute Error (MAE): Average absolute difference
+- Mean Squared Error (MSE): Penalizes larger errors more
+- Root Mean Squared Error (RMSE): Same scale as target
+- R-squared: Proportion of variance explained
+
+7. Cross-Validation
+
+Techniques to get reliable performance estimates:
+
+K-Fold Cross-Validation:
+- Split data into K folds
+- Train on K-1 folds, test on remaining fold
+- Repeat K times, average results
+- Typically K=5 or K=10
+
+Stratified K-Fold:
+- Maintains class proportions in each fold
+- Important for imbalanced datasets
+
+Time Series Split:
+- Respect temporal order
+- Train on past, test on future
+
+8. Data Science Workflow
+
+1. Problem Definition:
+   - What question are we answering?
+   - What does success look like?
+
+2. Data Collection:
+   - Gather relevant data
+   - Assess data quality and quantity
+
+3. Data Exploration:
+   - Understand distributions and patterns
+   - Identify issues and opportunities
+
+4. Data Preparation:
+   - Clean and transform data
+   - Engineer features
+   - Handle missing values and outliers
+
+5. Modeling:
+   - Select appropriate algorithms
+   - Train and tune models
+   - Compare different approaches
+
+6. Evaluation:
+   - Validate on hold-out test set
+   - Check for overfitting
+   - Assess real-world performance
+
+7. Deployment:
+   - Integrate model into production
+   - Monitor performance
+   - Set up retraining pipeline
+
+8. Communication:
+   - Visualize results
+   - Present findings to stakeholders
+   - Provide actionable recommendations
+
+9. Tools and Technologies
+
+Programming Languages:
+- Python: Most popular, rich ecosystem (pandas, scikit-learn, TensorFlow)
+- R: Statistical analysis, visualization
+- SQL: Database querying
+
+Libraries:
+- NumPy: Numerical computing
+- Pandas: Data manipulation
+- Matplotlib/Seaborn: Visualization
+- Scikit-learn: Machine learning
+- TensorFlow/PyTorch: Deep learning
+
+Big Data Tools:
+- Apache Spark: Distributed processing
+- Hadoop: Distributed storage
+- Dask: Parallel computing in Python
+
+10. Ethics and Considerations
+
+Bias in Data:
+- Historical bias: Past discrimination in data
+- Sampling bias: Non-representative samples
+- Measurement bias: How data was collected
+
+Privacy:
+- Anonymization techniques
+- Differential privacy
+- GDPR compliance
+
+Transparency:
+- Explainable AI: Understanding model decisions
+- Documentation: Clear methodology
+- Reproducibility: Others can verify results
+
+Fairness:
+- Equal treatment across groups
+- Disparate impact analysis
+- Regular audits and monitoring

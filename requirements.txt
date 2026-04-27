@@ -1,0 +1,16 @@
+# Smart Study Assistant - Required Dependencies
+
+# Core dependencies
+anthropic>=0.18.0
+
+# Optional: For enhanced features
+# numpy>=1.24.0
+# pandas>=2.0.0
+# scikit-learn>=1.3.0
+
+# Note: The current implementation uses only built-in Python libraries
+# and the Anthropic SDK for minimal dependency footprint.
+# Uncomment the optional dependencies above if implementing:
+# - Vector embeddings for better retrieval
+# - Advanced analytics and logging
+# - Machine learning-based relevance scoring

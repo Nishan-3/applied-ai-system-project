@@ -1,0 +1,56 @@
+graph TD
+    A[User Query] --> B{Guardrails Check}
+    B -->|Unsafe| C[Reject Query]
+    B -->|Safe| D[Document Retriever]
+    
+    D --> E[Knowledge Base]
+    E --> F[Retrieve Relevant Documents]
+    
+    F --> G[RAG Context Builder]
+    G --> H[AI Response Generator]
+    
+    H --> I[Confidence Scorer]
+    I --> J{Safety Validation}
+    
+    J -->|Pass| K[Return Response]
+    J -->|Fail| L[Override with Safe Response]
+    
+    K --> M[Log Interaction]
+    L --> M
+    
+    M --> N[Save to History]
+    
+    style A fill:#e1f5ff
+    style E fill:#fff4e1
+    style H fill:#ffe1f5
+    style M fill:#e1ffe1
+    style C fill:#ffe1e1
+    style L fill:#ffe1e1
+    
+    subgraph "Input Processing"
+        A
+        B
+    end
+    
+    subgraph "RAG System"
+        D
+        E
+        F
+        G
+    end
+    
+    subgraph "AI Core"
+        H
+    end
+    
+    subgraph "Validation & Output"
+        I
+        J
+        K
+        L
+    end
+    
+    subgraph "Logging & Monitoring"
+        M
+        N
+    end

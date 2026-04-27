@@ -1,0 +1,147 @@
+Neural Networks and Deep Learning
+
+A neural network is a computational model inspired by the way biological neural networks in the human brain process information.
+
+Basic Structure:
+
+1. Neurons (Nodes)
+The fundamental unit of a neural network. Each neuron:
+- Receives inputs from other neurons or input data
+- Applies weights to each input
+- Sums the weighted inputs
+- Applies an activation function
+- Outputs a value
+
+2. Layers
+Neural networks are organized in layers:
+
+Input Layer: Receives the raw data
+- Number of neurons = number of features
+
+Hidden Layers: Process information between input and output
+- Can have multiple hidden layers (deep learning)
+- Each layer learns increasingly abstract features
+
+Output Layer: Produces the final prediction
+- Number of neurons = number of output classes (classification) or 1 (regression)
+
+3. Weights and Biases
+- Weights: Connections between neurons, adjusted during training
+- Biases: Additional parameters that help shift activation functions
+
+4. Activation Functions
+Introduce non-linearity, allowing networks to learn complex patterns:
+
+ReLU (Rectified Linear Unit): f(x) = max(0, x)
+- Most popular in hidden layers
+- Fast to compute
+- Helps with vanishing gradient problem
+
+Sigmoid: f(x) = 1 / (1 + e^(-x))
+- Outputs between 0 and 1
+- Used in binary classification output
+
+Tanh: f(x) = (e^x - e^(-x)) / (e^x + e^(-x))
+- Outputs between -1 and 1
+- Zero-centered
+
+Softmax: Used for multi-class classification
+- Converts outputs to probabilities that sum to 1
+
+5. Forward Propagation
+The process of passing input data through the network:
+1. Input data enters the input layer
+2. Data flows through hidden layers
+3. Each neuron applies weights, sums, and activation
+4. Final output is produced
+
+6. Backpropagation
+The learning algorithm for neural networks:
+1. Calculate error (difference between prediction and actual)
+2. Propagate error backward through the network
+3. Calculate gradient of loss with respect to each weight
+4. Update weights using gradient descent
+
+7. Training Process
+
+Loss Function: Measures how wrong predictions are
+- Mean Squared Error (regression)
+- Cross-Entropy (classification)
+
+Optimization: Adjusting weights to minimize loss
+- Gradient Descent: Basic optimizer
+- Stochastic Gradient Descent (SGD): Uses mini-batches
+- Adam: Adaptive learning rate optimizer (very popular)
+
+Learning Rate: Controls how much weights change
+- Too high: Training unstable, may not converge
+- Too low: Training very slow
+
+Epochs: Number of times the entire training dataset passes through the network
+
+Batch Size: Number of samples processed before updating weights
+
+8. Deep Learning
+
+Deep Neural Networks: Networks with many hidden layers
+- Can learn hierarchical features
+- Require more data and computation
+- More prone to overfitting
+
+Common Architectures:
+
+Convolutional Neural Networks (CNNs):
+- Excellent for image processing
+- Use convolutional layers to detect spatial patterns
+- Applications: Image classification, object detection
+
+Recurrent Neural Networks (RNNs):
+- Process sequential data
+- Have memory of previous inputs
+- Applications: Time series, natural language
+
+Long Short-Term Memory (LSTM):
+- Special type of RNN
+- Better at learning long-term dependencies
+- Solves vanishing gradient problem in RNNs
+
+Transformers:
+- Modern architecture for sequence processing
+- Uses attention mechanisms
+- Foundation for models like GPT, BERT
+
+9. Regularization Techniques
+
+Dropout: Randomly deactivate neurons during training
+- Prevents overfitting
+- Forces network to learn robust features
+
+L1/L2 Regularization: Add penalty for large weights
+- L1: Promotes sparsity
+- L2: Promotes smaller weights
+
+Early Stopping: Stop training when validation performance stops improving
+
+Data Augmentation: Create variations of training data
+- Especially useful for images
+
+10. Practical Considerations
+
+Computational Resources:
+- Training deep networks requires GPUs/TPUs
+- Can take days or weeks for large models
+
+Hyperparameter Tuning:
+- Learning rate, batch size, number of layers, neurons per layer
+- Use validation set to evaluate different configurations
+
+Transfer Learning:
+- Use pre-trained models as starting point
+- Fine-tune on your specific task
+- Requires less data and training time
+
+Common Challenges:
+- Vanishing/Exploding Gradients: Very deep networks struggle to learn
+- Overfitting: Model memorizes training data
+- Computational Cost: Training can be expensive
+- Interpretability: Hard to understand what network learned
